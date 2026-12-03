@@ -4,4 +4,5 @@ The only requirement to access the tool password is to join our Discord server: 
 Once you have joined the server, you will be able to obtain the password needed to use the tool. No payment is required.
 
 https://github.com/user-attachments/assets/0de87927-c4f3-4a8b-a518-c470e1458542
+
 https://www.youtube.com/watch?v=csbirVCetEQ
